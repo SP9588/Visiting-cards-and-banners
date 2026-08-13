@@ -1,0 +1,6 @@
+{
+  "name": "Me + U Business Directory & Poster Portal",
+  "description": "Universal Business Visiting Card, Job Poster & Banner Directory Engine with ₹500 Registration Payment Gateway and Server-Side AI Customizer",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
